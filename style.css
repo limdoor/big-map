@@ -1,0 +1,60 @@
+
+html,body,#map{
+  height:100%;
+  margin:0;
+}
+
+#zoneSelect{
+  position:fixed;
+  top:10px;
+  left:10px;
+  z-index:1000;
+}
+
+#bottom{
+  position:fixed;
+  bottom:10px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:10px;
+  z-index:1000;
+}
+
+#bottom button{
+  font-size:16px;
+  padding:12px 18px;
+}
+
+#parcelBox{
+  position:fixed;
+  bottom:70px;
+  left:50%;
+  transform:translateX(-50%);
+  background:#fff;
+  border:2px solid #333;
+  padding:10px;
+  display:none;
+  z-index:1001;
+}
+
+#stat{
+  position:fixed;
+  right:10px;
+  bottom:80px;
+  width:280px;
+  background:#fff;
+  border:2px solid #333;
+  padding:8px;
+  display:none;
+  z-index:1001;
+}
+
+.grid-label{
+  background:#2e7d32;
+  color:#fff;
+  border-radius:50%;
+  text-align:center;
+  line-height:20px;
+  font-size:12px;
+}
